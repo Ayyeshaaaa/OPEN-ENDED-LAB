@@ -1,0 +1,10 @@
+aws_region        = "me-central-1"
+env_prefix        = "lab15"
+vpc_cidr_block    = "10.0.0.0/16"
+subnet_cidr_block = "10.0.1.0/24"
+availability_zone = "me-central-1a"
+instance_type     = "t3.micro"
+ami_id            = "ami-05524d6658fcf35b6" # Amazon Linux 2023
+key_name          = "cc-lab-key"
+public_key_path   = "~/.ssh/id_ed25519.pub"
+private_key_path  = "~/.ssh/id_ed25519"
